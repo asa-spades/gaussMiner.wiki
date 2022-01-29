@@ -9,7 +9,7 @@ Some of its functions are listed below:
 * --gjf creates new Gaussian input files 
 * --dataBase creates a csv file with someone of the physicochemical properties scraped for (It should be pretty easy to modify existing code to scape for pretty much any other properties in the logFile).  
 
-The dataBase flag currently produces free energy, scf energy, alpha occ. HOMO / LUMO, HOMO-1 number, beta occ. HOMO / LUMO (for unrestricted systems).
+The dataBase flag currently produces free energy, scf energy, alpha occ. HOMO / LUMO, HOMO-1 number, and beta occ. HOMO / LUMO (for unrestricted systems).
 In the future I would really like the code to report molecular formulas, scan the configuration space for explicit water molecules and report those as another fileobject property.  
  
 I'm graduating soon so I'm putting up the jupyter notebook I've been using to work on it in case it helps anyone else work on this code.
