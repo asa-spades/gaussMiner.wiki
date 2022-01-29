@@ -10,7 +10,7 @@ Welcome to the gaussMiner wiki!
 * --dataBase creates a csv file with someone of the physicochemical properties scraped for (It should be pretty easy to modify existing code to scape for pretty much any other properties in the logFile).  
 ### In the future I would really like the code to report molecular formulas, scan the configuration space for explicit water molecules and report those as another fileobject property.  
  
-### I'm graduating soon so I'm putting up the jupyter notebook I've been using to work on it incase it helps anyone else work on this code.
+### I'm graduating soon so I'm putting up the jupyter notebook I've been using to work on it in case it helps anyone else work on this code.
 
 ## Usage:
 
