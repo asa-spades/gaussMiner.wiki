@@ -1,0 +1,25 @@
+Welcome to the gaussMiner wiki!
+
+# Welcome to gaussMiner!
+## Written in python 3
+## This script was written to data mine Gaussian files.  Originally I wanted to create a database, but the code turned out to be very useful for routine log file parsing tasks and making coordinate files.  
+## Some of its functions are listed below:
+* --XYZs flag produces .xyz files from final coordinates in Gaussion log file (no guarantee about imaginary frequencies or stationary points, someone could add that field later)
+* --latexXYZ produces xyz coordinates for all files in LaTeX tabular format (use the longtable package to cross page breaks with tables).  This was helpful for dropping into manuscript SIs or thesis documents.  
+* --gjf creates new Gaussian input files 
+* --dataBase creates a csv file with someone of the physicochemical properties scraped for (It should be pretty easy to modify existing code to scape for pretty much any other properties in the logFile).  
+### In the future I would really like the code to report molecular formulas, scan the configuration space for explicit water molecules and report those as another fileobject property.  
+ 
+### I'm graduating soon so I'm putting up the jupyter notebook I've been using to work on it incase it helps anyone else work on this code.
+
+## Usage:
+
+python gaussMiner.py '<glob_pattern>' --dataBase --latexXYZ --XYZs --gjf
+
+* any of the above flags can be left off if you don't want the corresponding file(s) to be produced.
+* the glob expression pattern must be enclosed in quotes (e.g. '*.log') to keep the shell from expanding wildcards etc before the python code can run it.
+
+## Example:
+python gaussMiner.py 'HSO4\*3W\*log' --XYZs
+
+
